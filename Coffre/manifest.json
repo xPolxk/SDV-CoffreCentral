@@ -1,0 +1,5 @@
+{
+ "Name":"Coffre centralisé","Author":"Atelier","Version":"1.2.0",
+ "Description":"Recherche et retrait depuis les coffres en solo.",
+ "UniqueID":"Atelier.CoffreCentral","EntryDll":"Coffre.dll","MinimumApiVersion":"4.0.0"
+}

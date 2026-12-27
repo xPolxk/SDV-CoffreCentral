@@ -1,0 +1,9 @@
+**/bin/
+**/obj/
+.vs/
+*.user
+*.dll
+config.json
+attachments/
+*.zip
+!dist/CoffreCentral-1.2.0.zip
